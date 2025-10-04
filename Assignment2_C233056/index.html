@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Responsive E-Commerce Website</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="font-sans bg-gray-50">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full bg-white shadow-md z-50">
+    <nav class="container mx-auto flex items-center justify-between px-4 py-3">
+      <div class="text-2xl font-bold text-blue-600">MyShop</div>
+      <div class="hidden md:flex space-x-6">
+        <a href="#" class="hover:text-blue-600">Home</a>
+        <a href="#products" class="hover:text-blue-600">Products</a>
+        <a href="#reviews" class="hover:text-blue-600">Reviews</a>
+        <a href="#contact" class="hover:text-blue-600">Contact</a>
+      </div>
+      <!-- Hamburger -->
+      <div class="md:hidden">
+        <button id="menu-btn" class="text-2xl">&#9776;</button>
+      </div>
+    </nav>
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden flex-col space-y-2 bg-gray-100 px-4 py-3 md:hidden">
+      <a href="#" class="hover:text-blue-600">Home</a>
+      <a href="#products" class="hover:text-blue-600">Products</a>
+      <a href="#reviews" class="hover:text-blue-600">Reviews</a>
+      <a href="#contact" class="hover:text-blue-600">Contact</a>
+    </div>
+  </header>
+
+  <!-- Hero / Banner -->
+  <section class="mt-16">
+    <div class="h-[70vh] bg-cover bg-center flex items-center justify-center text-center text-white" style="background-image: url('image/bannnar.png')">
+      <div class="bg-black bg-opacity-50 p-6 rounded-lg">
+        <h1 class="text-4xl md:text-6xl font-bold">Welcome to MyShop</h1>
+        <p class="mt-4 text-lg">Your one-stop shop for the best products</p>
+        <a href="#products" class="mt-6 inline-block px-6 py-2 bg-blue-600 text-white rounded-lg shadow hover:bg-blue-700">Shop Now</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products Section -->
+  <section id="products" class="py-12 container mx-auto px-4">
+    <h2 class="text-3xl font-bold text-center mb-8">Our Products</h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+      <!-- Card -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="image/p1.jpeg" alt="Samgung S24 Ulta" class="w-50 mx-auto h-60 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-bold">Samgung S24 Ulta</h3>
+          <p class="text-gray-600 mt-2">Samsung Galaxy S24 Ultra: 6.8" AMOLED, Snapdragon 8 Gen 3, 200MP camera
+            , S Pen, titanium design, powerful performance, long-lasting battery.</p>
+          <p class="mt-2 font-semibold text-blue-600">$25.00</p>
+          <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Buy Now</button>
+        </div>
+      </div>
+      <!-- Repeat cards -->
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="image/p2.jpeg" alt="Product" class="w-50 mx-auto h-60 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-bold">Honour 300Pro </h3>
+          <p class="text-gray-600 mt-2">Honor 300 Pro: 6.78″ AMOLED 120Hz display, Snapdragon 8 Gen 3, triple rear 
+            cameras (50 + 50 + 12 MP), 5300mAh battery, 100W wired & 80W wireless charging</p>
+          <p class="mt-2 font-semibold text-blue-600">$30.00</p>
+          <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Buy Now</button>
+        </div>
+      </div>
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="image/p3.jpeg" alt="Product" class="w-50 mx-auto h-60 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-bold">Vivo X300Pro </h3>
+          <p class="text-gray-600 mt-2">Vivo X300 Pro: 6.78″ LTPO AMOLED 120Hz display, Dimensity 9500 chip, triple-camera setup 
+            (50MP main + 50MP ultra-wide + 200MP periscope), ~6000-7000mAh battery.</p>
+          <p class="mt-2 font-semibold text-blue-600">$40.00</p>
+          <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Buy Now</button>
+        </div>
+      </div>
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="image/p6.jpeg" alt="Product" class="w-50 mx-auto h-60 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-bold">Iphone 17 Pro max </h3>
+          <p class="text-gray-600 mt-2">iPhone 17 Pro Max: 6.9″ LTPO OLED 120Hz display, A19 Pro chip, triple 48MP cameras 
+            (incl. telephoto), ~5,000mAh battery, 12GB RAM.</p>
+          <p class="mt-2 font-semibold text-blue-600">$22.00</p>
+          <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Buy Now</button>
+        </div>
+      </div>
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="image/p4.jpeg" alt="Product" class="w-50 mx-auto h-60 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-bold">Nokia 3310 </h3>
+          <p class="text-gray-600 mt-2">Nokia 3310 (2017 version): 2.4″ QVGA display, 2MP rear camera with flash,
+             1200mAh removable battery, microSD up to 32GB, FM radio.</p>
+          <p class="mt-2 font-semibold text-blue-600">$18.00</p>
+          <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Buy Now</button>
+        </div>
+      </div>
+      <div class="bg-white shadow-md rounded-lg overflow-hidden hover:scale-105 transition">
+        <img src="image/p5.jpeg" alt="Product" class="w-50 mx-auto h-60 object-cover">
+        <div class="p-4">
+          <h3 class="text-xl font-bold">Sympony BL36 </h3>
+          <p class="text-gray-600 mt-2">Do you mean “Symphony BL36”, “Synphony BL36”, or “Synphony B-L36”? If you can confirm the brand (e.g. Symphony, Sony, etc.) or any specs 
+            (screen size, camera, battery), I can help you write a description.</p>
+          <p class="mt-2 font-semibold text-blue-600">$50.00</p>
+          <button class="mt-4 w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Buy Now</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews Section -->
+  <section id="reviews" class="py-12 bg-gray-100">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">Customer Reviews</h2>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white p-6 shadow-md rounded-lg text-center">
+          <img src="image/rev.jpeg" class="w-16 h-16 rounded-full mx-auto" />
+          <h3 class="mt-4 font-semibold">Nilakantho Remon </h3>
+          <p class="text-yellow-500">★★★★★</p>
+          <p class="text-gray-600 mt-2">Amazing product! Highly recommend.</p>
+        </div>
+        <div class="bg-white p-6 shadow-md rounded-lg text-center">
+          <img src="image/rev2.jpeg" class="w-16 h-16 rounded-full mx-auto" />
+          <h3 class="mt-4 font-semibold">MD. Osman</h3>
+          <p class="text-yellow-500">★★★★☆</p>
+          <p class="text-gray-600 mt-2">Very good quality and fast delivery.</p>
+        </div>
+        <div class="bg-white p-6 shadow-md rounded-lg text-center">
+          <img src="image/rev3.JPG" class="w-16 h-16 rounded-full mx-auto" />
+          <h3 class="mt-4 font-semibold">Abdul Hakim </h3>
+          <p class="text-yellow-500">★★★★★</p>
+          <p class="text-gray-600 mt-2">Excellent! Will shop again.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="py-12 container mx-auto px-4">
+    <div class="grid md:grid-cols-2 gap-8 items-center">
+      <img src="image/aboutpic.jpg" alt="About" class="rounded-lg shadow-md">
+      <div>
+        <h2 class="text-3xl font-bold mb-4">About Us</h2>
+        <p class="text-gray-600 mb-4">
+          At MyShop, we are dedicated to offering top-quality products at budget-friendly prices. Our goal is to deliver excellent quality and service.
+        </p>
+        <a href="#products" class="px-6 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-12 bg-gray-100">
+    <div class="container mx-auto px-4">
+      <h2 class="text-3xl font-bold text-center mb-8">Contact Us</h2>
+      <div class="grid md:grid-cols-2 gap-8">
+        <!-- Info -->
+        <div>
+          <p><strong>Address:</strong> CDA , Chittagong </p>
+          <p><strong>Email:</strong> support@myshop.com</p>
+          <p><strong>Phone:</strong> +880 1973792764</p>
+        </div>
+        <!-- Form -->
+        <form class="bg-white p-6 rounded-lg shadow-md space-y-4">
+          <input type="text" placeholder="Name" class="w-full border border-gray-300 p-2 rounded">
+          <input type="email" placeholder="Email" class="w-full border border-gray-300 p-2 rounded">
+          <textarea placeholder="Message" class="w-full border border-gray-300 p-2 rounded"></textarea>
+          <button class="w-full bg-blue-600 text-white py-2 rounded hover:bg-blue-700">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-blue-600 text-white py-6 mt-12">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+      <p>&copy; 2025 MyShop. All rights reserved.</p>
+      <!-- <div class="flex space-x-4 mt-4 md:mt-0">
+        <a href="#" class="hover:text-gray-200">Home</a>
+        <a href="#about" class="hover:text-gray-200">About</a>
+        <a href="#contact" class="hover:text-gray-200">Contact</a>
+      </div> -->
+    </div>
+  </footer>
+
+  <!-- Simple Toggle Script for Hamburger -->
+  <script>
+    document.getElementById("menu-btn").addEventListener("click", function () {
+      document.getElementById("mobile-menu").classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>
